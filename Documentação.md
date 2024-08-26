@@ -19,11 +19,7 @@ PRJ003_ANALISE_DE_SENHA/
 
 ├── README.md
 
-├── config.ini
-
 ├── main.py
-
-├── app.py
 
 └── senhas_faceis.py
 
@@ -38,7 +34,7 @@ PRJ003_ANALISE_DE_SENHA/
 **Clone este repositório em sua máquina local:**
 
 **Copiar código**
-`git clone https://github.com/seu-usuario/PRJ003_ANALISE_DE_SENHA.git`
+`git clone https://github.com/guilherme-ags-piraju/ANALISE_DE_SENHAS.git`
 
 ## Dependências
 O projeto utiliza bibliotecas padrão do Python, então não é necessário instalar dependências adicionais.
