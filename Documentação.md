@@ -30,11 +30,7 @@ PRJ003_ANALISE_DE_SENHA/
 ## Arquivos Principais
 **README.md:** Documento que fornece uma visão geral do projeto, instruções de instalação e uso.
 
-**config.ini:** Arquivo de configuração para ajustes de parâmetros do programa.
-
 **main.py:** Script principal que contém a lógica da interface gráfica e chama as funções necessárias.
-
-**app.py:** Contém as funções principais para validação da senha e geração de senhas seguras.
 
 **senhas_faceis.py:** Módulo que contém uma lista de senhas fracas conhecidas para comparação.
 
