@@ -4,13 +4,13 @@
 O PRJ003_ANALISE_DE_SENHA é um programa Python que avalia a força de uma senha fornecida com base em vários critérios, como comprimento, inclusão de letras maiúsculas e minúsculas, números, caracteres especiais e a ausência de padrões comuns. Além disso, o programa oferece a opção de gerar uma senha segura e exportar relatórios detalhados.
 
 ## Funcionalidades
-Avaliação de Senha: Avalia a força da senha fornecida e exibe um feedback detalhado com base em vários critérios de segurança.
+**Avaliação de Senha:** Avalia a força da senha fornecida e exibe um feedback detalhado com base em vários critérios de segurança.
 
-Geração de Senha Segura: Gera uma senha segura com um comprimento específico e a salva em um arquivo CSV.
+**Geração de Senha Segura:** Gera uma senha segura com um comprimento específico e a salva em um arquivo CSV.
 
-Exportação de Relatórios: Exporta as senhas geradas para um arquivo CSV para futuras referências.
+**Exportação de Relatórios:** Exporta as senhas geradas para um arquivo CSV para futuras referências.
 
-Feedback Visual: Atualiza o feedback visual em tempo real com base no comprimento da senha digitada.
+**Feedback Visual:** Atualiza o feedback visual em tempo real com base no comprimento da senha digitada.
 
 ## Estrutura do Projeto
 PRJ003_ANALISE_DE_SENHA/
@@ -28,15 +28,15 @@ PRJ003_ANALISE_DE_SENHA/
 └── senhas_faceis.py
 
 ## Arquivos Principais
-README.md: Documento que fornece uma visão geral do projeto, instruções de instalação e uso.
+**README.md:** Documento que fornece uma visão geral do projeto, instruções de instalação e uso.
 
-config.ini: Arquivo de configuração para ajustes de parâmetros do programa.
+**config.ini:** Arquivo de configuração para ajustes de parâmetros do programa.
 
-main.py: Script principal que contém a lógica da interface gráfica e chama as funções necessárias.
+**main.py:** Script principal que contém a lógica da interface gráfica e chama as funções necessárias.
 
-app.py: Contém as funções principais para validação da senha e geração de senhas seguras.
+**app.py:** Contém as funções principais para validação da senha e geração de senhas seguras.
 
-senhas_faceis.py: Módulo que contém uma lista de senhas fracas conhecidas para comparação.
+**senhas_faceis.py:** Módulo que contém uma lista de senhas fracas conhecidas para comparação.
 
 ## Instalação
 **Clone este repositório em sua máquina local:**
@@ -79,11 +79,11 @@ Exporta a senha gerada para um arquivo CSV chamado 'relatorio_senha_gerada.csv'.
 Atualiza o feedback visual em tempo real com base no comprimento da senha digitada, alterando a cor de fundo do campo de entrada.
 
 ## Histórico de Revisões
-v1.0 - 2024-08-25 - Guilherme Augusto * Criação da lógica inicial
+**v1.0** - 2024-08-25 - Guilherme Augusto * Criação da lógica inicial
 
-v1.1 - 2024-08-26 - Guilherme Augusto * Refatoração do código para maior clareza e eficiência * Adição de sugestões de senhas fortes * Implementação de feedback visual em tempo real * Adição de suporte para exportação de relatórios
+**v1.1** - 2024-08-26 - Guilherme Augusto * Refatoração do código para maior clareza e eficiência * Adição de sugestões de senhas fortes * Implementação de feedback visual em tempo real * Adição de suporte para exportação de relatórios
 
-v1.2 - 2024-08-26 - Guilherme Augusto * Implementação da função para gerar senha segura * Relatório detalhado com feedback completo * Mensagem de senha forte adicionada
+**v1.2** - 2024-08-26 - Guilherme Augusto * Implementação da função para gerar senha segura * Relatório detalhado com feedback completo * Mensagem de senha forte adicionada
 
 ## Contribuindo
 Sinta-se à vontade para abrir issues ou pull requests se encontrar problemas ou desejar adicionar novas funcionalidades.
