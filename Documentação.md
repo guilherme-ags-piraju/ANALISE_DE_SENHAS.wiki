@@ -44,8 +44,7 @@ PRJ003_ANALISE_DE_SENHA/
 O projeto utiliza bibliotecas padrão do Python, então não é necessário instalar dependências adicionais.
 
 ## Execução
-Para executar o script, utilize o comando:
-`python main.py`
+Para executar o script, basta abri-lo clicando duas vezes no arquivo 'main.pyw'.
 
 **Ao executar, você verá a interface gráfica que permitirá:**
 
